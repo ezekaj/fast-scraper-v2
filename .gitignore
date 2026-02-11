@@ -1,0 +1,9 @@
+# Output files
+results*.json
+results*.txt
+*_briefing.txt
+
+# Python
+__pycache__/
+*.pyc
+.env
